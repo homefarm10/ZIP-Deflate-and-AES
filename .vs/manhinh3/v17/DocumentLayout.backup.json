@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Duong\\AnNinhMang\\manhinh3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|d:\\duong\\anninhmang\\manhinh3\\manhinh3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|solutionrelative:manhinh3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|d:\\duong\\anninhmang\\manhinh3\\manhinh3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|solutionrelative:manhinh3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|d:\\duong\\anninhmang\\manhinh3\\manhinh3\\aeszip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|solutionrelative:manhinh3\\aeszip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|d:\\duong\\anninhmang\\manhinh3\\manhinh3\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C286A4E-10D6-4687-958D-40572ED4FD47}|manhinh3\\manhinh3.csproj|solutionrelative:manhinh3\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Duong\\AnNinhMang\\manhinh\\manhinh6\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Duong\\AnNinhMang\\manhinh\\manhinh5\\MainWindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1137,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "manhinh3\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\AssemblyInfo.cs",
+              "RelativeToolTip": "manhinh3\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:36:01.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh\\manhinh6\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\manhinh\\manhinh6\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh\\manhinh6\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\manhinh\\manhinh6\\MainWindow.xaml.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAswPcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T09:15:28.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh\\manhinh5\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\manhinh\\manhinh5\\MainWindow.xaml",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh\\manhinh5\\MainWindow.xaml",
+              "RelativeToolTip": "..\\manhinh\\manhinh5\\MainWindow.xaml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAIQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T10:08:01.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AESZIP.cs",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\AESZIP.cs",
+              "RelativeDocumentMoniker": "manhinh3\\AESZIP.cs",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\AESZIP.cs",
+              "RelativeToolTip": "manhinh3\\AESZIP.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAiwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:30:11.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "manhinh3\\MainWindow.xaml",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\MainWindow.xaml*",
+              "RelativeToolTip": "manhinh3\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-10T10:28:29.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "manhinh3\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Duong\\AnNinhMang\\manhinh3\\manhinh3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "manhinh3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAkwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:28:28.04Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
